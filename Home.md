@@ -4,7 +4,7 @@
 
 O projeto transforma riscos em controles executáveis, evidências observáveis e decisões objetivas:
 
-**Risco → Controle → Evidência → Decisão**
+**Risco -> Controle -> Evidência -> Decisão**
 
 ## Entenda em poucos minutos
 
@@ -14,17 +14,18 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 4. [LAB-03 — API e Contrato](LAB-03-API-e-Contrato): riscos protegidos pela suíte Playwright.
 5. [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry): proteção contra duplicidade em retries de APIs assíncronas.
 6. [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS): consistência transacional, Transactional Outbox e NATS JetStream.
-7. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
-8. [Como Executar](Como-Executar): instalação e validação local.
+7. [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida): Distributed Failure & Recovery Pack com Toxiproxy, consistência sob partição e evidências diagnósticas em JSON.
+8. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
+9. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit 4d378a9](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/4d378a9)
+- Entrega atual: [commit d57d2c1](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d57d2c1)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 8 testes unitários e 17 controles Playwright aprovados (Total: 25 testes).
-- Escopo: LAB-01 a LAB-05 e AI-01.
-- Registro atual: [Checkpoint LAB-05](Checkpoint-LAB-05).
-- Histórico: [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 8 testes unitários e 23 controles Playwright aprovados (Total: 31 testes).
+- Escopo: LAB-01 a LAB-06 e AI-01.
+- Registro atual: [Checkpoint LAB-06](Checkpoint-LAB-06).
+- Histórico: [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

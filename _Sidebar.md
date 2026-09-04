@@ -11,6 +11,7 @@
 - [LAB-03 — API e Contrato](LAB-03-API-e-Contrato)
 - [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry)
 - [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS)
+- [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida)
 
 ### Inteligência consultiva
 
@@ -19,6 +20,7 @@
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint LAB-06](Checkpoint-LAB-06)
 - [Checkpoint LAB-05](Checkpoint-LAB-05)
 - [Checkpoint AI-01](Checkpoint-AI-01)
 - [Checkpoint LAB-04](Checkpoint-LAB-04)
