@@ -12,15 +12,17 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 2. [LAB-01 — Charter e Hipóteses](LAB-01-Charter-e-Hipoteses): base documental e proteção contra suposições.
 3. [LAB-02 — Cloud Control Plane](LAB-02-Cloud-Control-Plane): contrato OpenAPI e mock fictício.
 4. [LAB-03 — API e Contrato](LAB-03-API-e-Contrato): riscos protegidos pela suíte Playwright.
-5. [Como Executar](Como-Executar): instalação e validação local.
+5. [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry): proteção contra duplicidade em retries de APIs assíncronas.
+6. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Laboratórios: [commit d69c0be](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
+- Laboratórios: [commit e58c854](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/e58c854d57033ab9925e11e7313e0eab8bc0f937)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: [Quality Gate aprovado](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions/runs/33829648653), com OpenAPI válida, build, typecheck e 7 testes aprovados.
-- Escopo: somente LAB-01, LAB-02 e LAB-03.
-- Registro completo: [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: [Quality Gate aprovado](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions/runs/33831985735), com OpenAPI válida, build, typecheck e 10 testes aprovados.
+- Escopo: LAB-01 a LAB-04.
+- Registro atual: [Checkpoint LAB-04](Checkpoint-LAB-04).
+- Histórico: [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

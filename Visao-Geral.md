@@ -17,13 +17,13 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-01](LAB-01-Charter-e-Hipoteses) | Como estudar um domínio público sem transformar hipótese em fato? | Charter, mapa público e Assumption Register |
 | [LAB-02](LAB-02-Cloud-Control-Plane) | Qual sistema pequeno permite exercitar riscos reais de APIs Cloud? | OpenAPI 3.1 e mock local executável |
 | [LAB-03](LAB-03-API-e-Contrato) | Quais controles produzem sinal útil com pouca manutenção? | Testes Playwright de API e contrato |
+| [LAB-04](LAB-04-Idempotencia-e-Retry) | Como impedir que retries legítimos dupliquem provisionamentos assíncronos? | Semântica idempotente, mapa de riscos e controles de integração |
 
 ## Limites
 
 - [LAB] O projeto é pessoal, público e não oficial.
 - [LAB] O mock não reproduz produto interno da TOTVS.
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
-- [LAB] LAB-04 e posteriores não fazem parte deste checkpoint.
+- [LAB] Persistência distribuída, NATS, Outbox, performance, segurança e observabilidade permanecem fora deste checkpoint.
 
-Próximo passo: [LAB-01 — Charter e Hipóteses](LAB-01-Charter-e-Hipoteses).
-
+Checkpoint atual: [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry).

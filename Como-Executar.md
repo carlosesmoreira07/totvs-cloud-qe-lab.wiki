@@ -34,6 +34,12 @@ npm run test:contract
 npm run validate:openapi
 ```
 
+Para repetir somente os controles de idempotência:
+
+```bash
+npx playwright test tests/api/idempotency.spec.ts
+```
+
 ## Contexto consultivo de impacto
 
 ```bash
@@ -41,4 +47,3 @@ npm run impact:context
 ```
 
 [LAB] Esse comando não decide qualidade: apenas identifica superfícies alteradas, controles candidatos e perguntas para revisão humana.
-
