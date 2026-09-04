@@ -19,7 +19,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, 38 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade e jornadas sintéticas ponta a ponta (Total: 72 testes).
+O comando executa typecheck, build, validação OpenAPI, 58 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade e jornadas sintéticas ponta a ponta (Total: 92 testes).
 
 ## Mock manual
 
@@ -52,7 +52,7 @@ npm run test:contract
 # Validação do contrato OpenAPI
 npm run validate:openapi
 
-# Testes unitários (AI-01, AI-02 e AI-03)
+# Testes unitários (AI-01, AI-02, AI-03 e AI-04)
 npm run test:unit
 ```
 
@@ -74,4 +74,7 @@ npm run ai:failure-advisory
 
 # Executar AI Telemetry Intelligence consultivo sobre traces e métricas do LAB-07
 npm run ai:telemetry-advisory
+
+# Executar AI Journey Intelligence consultivo sobre jornadas e SLAs do LAB-08
+npm run ai:journey-advisory
 ```
