@@ -20,16 +20,17 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 12. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
 13. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
 14. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
-15. [Como Executar](Como-Executar): instalação e validação local.
+15. [AI-05 — Executive Quality Scorecard](AI-05-Executive-Quality-Scorecard): síntese determinística de riscos, controles, jornadas, resiliência, observabilidade, performance, regressão e gaps em JSON/Markdown/HTML/PDF, com advisory opcional.
+16. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit d1a197d](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d1a197d)
+- Entrega atual: [commit 8b3a2f8](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/8b3a2f8da4d01538fd4011daa49c4a8ae92ae741)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 58 testes unitários e 39 controles Playwright aprovados (Total: 97 testes).
-- Escopo: LAB-01 a LAB-09 e AI-01 a AI-04.
-- Registro atual: [Checkpoint LAB-09](Checkpoint-LAB-09).
-- Histórico: [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 78 testes unitários e 39 controles Playwright aprovados (Total: 117 testes). Scorecard determinístico atual: `YELLOW`, com 22/34 riscos exercitados e zero controles exercitados falhos.
+- Escopo: LAB-01 a LAB-09 e AI-01 a AI-05.
+- Registro atual: [Checkpoint AI-05](Checkpoint-AI-05).
+- Histórico: [Checkpoint LAB-09](Checkpoint-LAB-09), [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

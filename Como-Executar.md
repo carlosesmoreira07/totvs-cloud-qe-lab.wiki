@@ -19,7 +19,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, 58 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade, jornadas sintéticas e performance (Total: 97 testes).
+O comando executa typecheck, build, validação OpenAPI, 78 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade, jornadas sintéticas e performance (Total: 117 testes).
 
 ## Mock manual
 
@@ -61,7 +61,7 @@ npm run test:contract
 # Validação do contrato OpenAPI
 npm run validate:openapi
 
-# Testes unitários (AI-01, AI-02, AI-03 e AI-04)
+# Testes unitários (AI-01 a AI-05)
 npm run test:unit
 ```
 
@@ -86,4 +86,12 @@ npm run ai:telemetry-advisory
 
 # Executar AI Journey Intelligence consultivo sobre jornadas e SLAs do LAB-08
 npm run ai:journey-advisory
+
+# Gerar scorecard determinístico em JSON, Markdown, HTML e PDF
+npm run scorecard
+
+# Interpretar o scorecard com IA consultiva; sem chave usa fallback seguro
+npm run ai:scorecard
 ```
+
+Artefatos: [`current.json`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/current.json), [`executive-summary.md`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-summary.md), [`executive-scorecard.html`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-scorecard.html) e [`executive-scorecard.pdf`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-scorecard.pdf).
