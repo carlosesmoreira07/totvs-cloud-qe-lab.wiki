@@ -2,19 +2,21 @@
 
 ## Papel
 
-[LAB] IA pode futuramente sugerir riscos impactados, testes afetados, gaps e perguntas. Ela não aprova ou reprova releases.
+[LAB] A IA sugere riscos impactados, controles afetados, gaps, testes suspeitos, preocupações de segurança, checks e perguntas. Ela nunca aprova ou reprova mudanças.
 
 ## Estado atual
 
-O protótipo `npm run impact:context` coleta o diff e produz contexto determinístico. Nenhum modelo externo ou segredo é necessário neste checkpoint.
+[LAB] O [AI-01](AI-01-QE-Intelligence-Layer) conecta a QE Intelligence Layer à OpenAI API por uma interface substituível, exige saída estruturada e publica apenas um advisory no summary do Pull Request.
+
+O Quality Gate permanece independente, objetivo e determinístico.
 
 ## Guardrails
 
-- a saída é advisory e passa por revisão humana;
-- indisponibilidade do modelo nunca bloqueia o gate;
-- credenciais vêm do ambiente ou de secret manager e não são versionadas;
-- o provedor deve ficar atrás de um adaptador substituível;
-- inferências devem ser diferenciadas das evidências usadas.
+- decisão final sempre humana;
+- contexto limitado ao diff relevante, riscos/controles conhecidos, OpenAPI e resumo dos testes;
+- código do PR testado sem acesso à chave da OpenAI;
+- chave lida somente de `OPENAI_API_KEY`;
+- resposta validada localmente antes da publicação;
+- falha ou ausência de chave resulta em `AI_ADVISORY_UNAVAILABLE` sem afetar o gate.
 
-Fonte versionada: [arquitetura de IA assistiva](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/docs/ai-assisted-impact-analysis.md).
-
+Fonte versionada: [arquitetura da QE Intelligence Layer](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/docs/ai-assisted-impact-analysis.md).

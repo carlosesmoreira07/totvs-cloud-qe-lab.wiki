@@ -18,6 +18,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-02](LAB-02-Cloud-Control-Plane) | Qual sistema pequeno permite exercitar riscos reais de APIs Cloud? | OpenAPI 3.1 e mock local executável |
 | [LAB-03](LAB-03-API-e-Contrato) | Quais controles produzem sinal útil com pouca manutenção? | Testes Playwright de API e contrato |
 | [LAB-04](LAB-04-Idempotencia-e-Retry) | Como impedir que retries legítimos dupliquem provisionamentos assíncronos? | Semântica idempotente, mapa de riscos e controles de integração |
+| [AI-01](AI-01-QE-Intelligence-Layer) | Como usar LLM para ampliar a revisão sem entregar a ela a decisão de qualidade? | Provider substituível, JSON validado, contexto mínimo e fallback não bloqueante |
 
 ## Limites
 
@@ -26,4 +27,4 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
 - [LAB] Persistência distribuída, NATS, Outbox, performance, segurança e observabilidade permanecem fora deste checkpoint.
 
-Checkpoint atual: [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry).
+Checkpoint atual: [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer).

@@ -11,8 +11,13 @@
 - [LAB-03 — API e Contrato](LAB-03-API-e-Contrato)
 - [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry)
 
+### Inteligência consultiva
+
+- [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer)
+
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint AI-01](Checkpoint-AI-01)
 - [Checkpoint LAB-04](Checkpoint-LAB-04)
 - [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03)
