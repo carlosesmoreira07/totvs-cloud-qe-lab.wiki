@@ -10,6 +10,7 @@
 - [LAB-02 — Cloud Control Plane](LAB-02-Cloud-Control-Plane)
 - [LAB-03 — API e Contrato](LAB-03-API-e-Contrato)
 - [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry)
+- [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS)
 
 ### Inteligência consultiva
 
@@ -18,6 +19,7 @@
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint LAB-05](Checkpoint-LAB-05)
 - [Checkpoint AI-01](Checkpoint-AI-01)
 - [Checkpoint LAB-04](Checkpoint-LAB-04)
 - [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03)

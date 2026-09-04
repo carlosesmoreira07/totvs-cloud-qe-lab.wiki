@@ -18,6 +18,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-02](LAB-02-Cloud-Control-Plane) | Qual sistema pequeno permite exercitar riscos reais de APIs Cloud? | OpenAPI 3.1 e mock local executável |
 | [LAB-03](LAB-03-API-e-Contrato) | Quais controles produzem sinal útil com pouca manutenção? | Testes Playwright de API e contrato |
 | [LAB-04](LAB-04-Idempotencia-e-Retry) | Como impedir que retries legítimos dupliquem provisionamentos assíncronos? | Semântica idempotente, mapa de riscos e controles de integração |
+| [LAB-05](LAB-05-Outbox-e-NATS) | Como garantir consistência transacional e entrega desacoplada em mensageria? | PostgreSQL, Transactional Outbox, NATS JetStream e consumer idempotente |
 | [AI-01](AI-01-QE-Intelligence-Layer) | Como usar LLM para ampliar a revisão sem entregar a ela a decisão de qualidade? | Provider substituível, JSON validado, contexto mínimo e fallback não bloqueante |
 
 ## Limites
@@ -25,6 +26,6 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [LAB] O projeto é pessoal, público e não oficial.
 - [LAB] O mock não reproduz produto interno da TOTVS.
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
-- [LAB] Persistência distribuída, NATS, Outbox, performance, segurança e observabilidade permanecem fora deste checkpoint.
+- [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, performance e observabilidade distribuída permanecem fora deste checkpoint.
 
-Checkpoint atual: [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer).
+Checkpoint atual: [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS).
