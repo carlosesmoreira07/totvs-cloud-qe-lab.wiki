@@ -15,20 +15,21 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 7. [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida): Distributed Failure & Recovery Pack com Toxiproxy, consistência sob partição e evidências diagnósticas em JSON.
 8. [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry): observabilidade distribuída com OpenTelemetry cobrindo os 6 spans do ciclo assíncrono, métricas de QE e rastreabilidade W3C.
 9. [LAB-08 — Jornadas Sintéticas E2E](LAB-08-Synthetic-and-End-to-End-Journeys): validação contínua de ponta a ponta do ciclo assíncrono completo, tolerância a falhas, convergência atômica e SLAs sintéticos de referência.
-10. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
-11. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
-12. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
-13. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
-14. [Como Executar](Como-Executar): instalação e validação local.
+10. [LAB-09 — Performance & Baseline](LAB-09-Performance-and-Baseline): testes de capacidade, latência sob concorrência, corrida idempotente e detecção determinística de regressão contra baseline.
+11. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
+12. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
+13. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
+14. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
+15. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit 3d9c8c9](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/3d9c8c9)
+- Entrega atual: [commit d1a197d](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d1a197d)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 58 testes unitários e 34 controles Playwright aprovados (Total: 92 testes).
-- Escopo: LAB-01 a LAB-08 e AI-01 a AI-04.
-- Registro atual: [Checkpoint AI-04](Checkpoint-AI-04).
-- Histórico: [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 58 testes unitários e 39 controles Playwright aprovados (Total: 97 testes).
+- Escopo: LAB-01 a LAB-09 e AI-01 a AI-04.
+- Registro atual: [Checkpoint LAB-09](Checkpoint-LAB-09).
+- Histórico: [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 
