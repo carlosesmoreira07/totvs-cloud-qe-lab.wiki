@@ -20,6 +20,7 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
 - Resultado: OpenAPI válida, build e typecheck aprovados, 7 testes aprovados.
 - Escopo: somente LAB-01, LAB-02 e LAB-03.
+- Registro completo: [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 
