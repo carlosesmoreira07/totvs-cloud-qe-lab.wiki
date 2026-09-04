@@ -21,6 +21,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-07](LAB-07-Observability-and-Telemetry) | Como diagnosticar falhas assíncronas e quebras de contexto com traces e métricas? | OpenTelemetry, 6 spans correlacionados, propagação W3C, métricas QE, OTel Collector e Jaeger |
 | [LAB-08](LAB-08-Synthetic-and-End-to-End-Journeys) | Como validar o ciclo de vida assíncrono completo e SLAs sintéticos com jornadas sintéticas? | 4 jornadas automatizadas E2E, SLAs sintéticos, rastreabilidade ponta a ponta e evidências JSON |
 | [LAB-09](LAB-09-Performance-and-Baseline) | Como avaliar capacidade, concorrência e regressão determinística contra baseline? | Scripts k6, corrida idempotente, baseline versionado, comparador 20% e evidências JSON |
+| [LAB-10](LAB-10-Security-Quality-Pack) | Como transformar sinais básicos de segurança em controles e evidências reproduzíveis? | TruffleHog, npm audit, Semgrep, ZAP passivo, testes de API e Security Status determinístico |
 | [AI-01](AI-01-QE-Intelligence-Layer) | Como usar LLM para ampliar a revisão sem entregar a ela a decisão de qualidade? | Provider substituível, JSON validado, contexto mínimo e fallback não bloqueante |
 | [AI-02](AI-02-Failure-Intelligence) | Como avaliar a degradação e recuperação distribuída com IA sem dar a ela poder de gate? | Ingestão de evidências JSON do LAB-06, métricas determinísticas, análise de consistência e guardrails |
 | [AI-03](AI-03-Telemetry-and-Trace-Intelligence) | Como correlacionar traces distribuídos e métricas sem alucinar causa raiz? | Ingestão de traces/métricas do LAB-07, correlação determinística, classificação rígida OBSERVED/INFERRED/GAP e guardrails |
@@ -32,6 +33,6 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [LAB] O projeto é pessoal, público e não oficial.
 - [LAB] O mock não reproduz produto interno da TOTVS.
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
-- [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de estresse volumétrico extremo e segurança avançada permanecem fora deste checkpoint.
+- [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de estresse volumétrico extremo, IAM, pentest e DAST ativo permanecem fora deste checkpoint.
 
-Checkpoint atual: [AI-05 — Executive Quality Scorecard](Checkpoint-AI-05).
+Checkpoint atual: [LAB-10 — Security Quality Pack](Checkpoint-LAB-10).

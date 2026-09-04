@@ -15,6 +15,7 @@
 - [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry)
 - [LAB-08 — Jornadas Sintéticas E2E](LAB-08-Synthetic-and-End-to-End-Journeys)
 - [LAB-09 — Performance & Baseline](LAB-09-Performance-and-Baseline)
+- [LAB-10 — Security Quality Pack](LAB-10-Security-Quality-Pack)
 
 ### Inteligência consultiva
 
@@ -27,6 +28,7 @@
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint LAB-10](Checkpoint-LAB-10)
 - [Checkpoint AI-05](Checkpoint-AI-05)
 - [Checkpoint LAB-09](Checkpoint-LAB-09)
 - [Checkpoint AI-04](Checkpoint-AI-04)

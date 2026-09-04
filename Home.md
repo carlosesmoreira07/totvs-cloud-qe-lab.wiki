@@ -16,21 +16,22 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 8. [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry): observabilidade distribuída com OpenTelemetry cobrindo os 6 spans do ciclo assíncrono, métricas de QE e rastreabilidade W3C.
 9. [LAB-08 — Jornadas Sintéticas E2E](LAB-08-Synthetic-and-End-to-End-Journeys): validação contínua de ponta a ponta do ciclo assíncrono completo, tolerância a falhas, convergência atômica e SLAs sintéticos de referência.
 10. [LAB-09 — Performance & Baseline](LAB-09-Performance-and-Baseline): testes de capacidade, latência sob concorrência, corrida idempotente e detecção determinística de regressão contra baseline.
-11. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
-12. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
-13. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
-14. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
-15. [AI-05 — Executive Quality Scorecard](AI-05-Executive-Quality-Scorecard): síntese determinística em JSON e leitura executiva em PT-BR no Markdown, HTML e PDF, com advisory opcional.
-16. [Como Executar](Como-Executar): instalação e validação local.
+11. [LAB-10 — Security Quality Pack](LAB-10-Security-Quality-Pack): controles determinísticos de secrets, dependências, SAST, DAST passivo e segurança da API local.
+12. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
+13. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
+14. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
+15. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
+16. [AI-05 — Executive Quality Scorecard](AI-05-Executive-Quality-Scorecard): síntese determinística em JSON e leitura executiva em PT-BR no Markdown, HTML e PDF, com advisory opcional.
+17. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit 5455ac6](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/5455ac61269b0ae530e1624e7205955bda82acee)
+- Entrega atual: [commit 2f95209](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/2f952096db4edc8c9af87da9c4d9c4ec9d72f076)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 78 testes unitários e 39 controles Playwright aprovados (Total: 117 testes). Scorecard determinístico atual: `YELLOW`, com 22/34 riscos exercitados e zero controles exercitados falhos; apresentação executiva em PT-BR validada em HTML/PDF sem cortes.
-- Escopo: LAB-01 a LAB-09 e AI-01 a AI-05.
-- Registro atual: [Checkpoint AI-05](Checkpoint-AI-05).
-- Histórico: [Checkpoint LAB-09](Checkpoint-LAB-09), [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate local aprovado, com OpenAPI 3.1 válida, build, typecheck, 90 testes unitários e 46 controles Playwright aprovados (Total: 136 testes). O Security Status determinístico é `YELLOW`: quatro scanners executados, zero findings abertos `HIGH`/`CRITICAL` e gap IAM explicitamente conhecido.
+- Escopo: LAB-01 a LAB-10 e AI-01 a AI-05.
+- Registro atual: [Checkpoint LAB-10](Checkpoint-LAB-10).
+- Histórico: [Checkpoint AI-05](Checkpoint-AI-05), [Checkpoint LAB-09](Checkpoint-LAB-09), [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 
@@ -41,6 +42,6 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 
 ## Limites conscientes
 
-[LAB] Não há integração com ambientes reais da TOTVS, Kubernetes, observabilidade avançada de produção, testes de estresse volumétrico, repositório histórico de métricas, DLQ ou segurança avançada. IA é apenas assistiva e nunca funciona como Quality Gate.
+[LAB] Não há integração com ambientes reais da TOTVS, Kubernetes, pentest, IAM, DAST ativo, testes de estresse volumétrico, repositório histórico de métricas ou DLQ. IA é apenas assistiva e nunca funciona como Quality Gate.
 
 Consulte o [repositório principal](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab) para código e documentação versionada.

@@ -5,6 +5,7 @@
 - Node.js 22 ou superior;
 - npm;
 - Docker com Docker Compose;
+- acesso para obter as imagens versionadas de TruffleHog, Semgrep e OWASP ZAP na primeira execução do pack de segurança;
 - portas locais `4010` (API mock), `5432` (PostgreSQL), `4222` (NATS JetStream), `8474` e `4223` (Toxiproxy), `4317` e `4318` (OTel Collector) e `16686` (Jaeger UI) disponíveis.
 
 Os testes usam o cliente HTTP do Playwright e não exigem navegador.
@@ -19,7 +20,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, 78 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade, jornadas sintéticas e performance (Total: 117 testes).
+O comando executa typecheck, build, validação OpenAPI, 90 testes unitários e 46 controles Playwright de API, contrato, integração, resiliência, observabilidade, jornadas, performance e segurança (Total: 136 testes).
 
 ## Mock manual
 
@@ -31,6 +32,12 @@ curl http://127.0.0.1:4010/health
 ## Suítes isoladas
 
 ```bash
+# Controles Playwright de segurança da API local (LAB-10)
+npm run test:security
+
+# TruffleHog, npm audit, Semgrep e OWASP ZAP passivo (LAB-10)
+npm run security:scan
+
 # Testes de performance completos com k6 e comparador (LAB-09)
 npm run test:performance
 
@@ -61,9 +68,11 @@ npm run test:contract
 # Validação do contrato OpenAPI
 npm run validate:openapi
 
-# Testes unitários (AI-01 a AI-05)
+# Testes unitários, incluindo normalização e regras do pack de segurança
 npm run test:unit
 ```
+
+Evidências normalizadas do LAB-10: [`summary.json`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/security/summary.json) e [`findings.json`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/security/findings.json). O DAST é passivo e aponta somente para o mock local.
 
 ## Visualização local de traces (Jaeger)
 
