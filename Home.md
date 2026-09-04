@@ -1,5 +1,3 @@
-# TOTVS Cloud QE Lab
-
 > [LAB] Laboratório pessoal, público e não oficial de Quality Engineering aplicado a Cloud. Não representa arquitetura, processos, dados ou decisões da TOTVS.
 
 O projeto transforma riscos em controles executáveis, evidências observáveis e decisões objetivas:
@@ -18,16 +16,17 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 8. [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry): observabilidade distribuída com OpenTelemetry cobrindo os 6 spans do ciclo assíncrono, métricas de QE e rastreabilidade W3C.
 9. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
 10. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
-11. [Como Executar](Como-Executar): instalação e validação local.
+11. [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence): análise consultiva de rastros distribuídos, métricas agregadas e gaps de observabilidade com classificações explícitas `[OBSERVED]`, `[INFERRED]` e `[GAP]`.
+12. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit 311b9c6](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/311b9c6)
+- Entrega atual: [commit c503ea9](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/c503ea9)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 22 testes unitários e 30 controles Playwright aprovados (Total: 52 testes).
-- Escopo: LAB-01 a LAB-07 e AI-01 a AI-02.
-- Registro atual: [Checkpoint LAB-07](Checkpoint-LAB-07).
-- Histórico: [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 38 testes unitários e 30 controles Playwright aprovados (Total: 68 testes).
+- Escopo: LAB-01 a LAB-07 e AI-01 a AI-03.
+- Registro atual: [Checkpoint AI-03](Checkpoint-AI-03).
+- Histórico: [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

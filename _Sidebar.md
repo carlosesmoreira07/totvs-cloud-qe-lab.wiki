@@ -18,10 +18,12 @@
 
 - [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer)
 - [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence)
+- [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence)
 
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint AI-03](Checkpoint-AI-03)
 - [Checkpoint LAB-07](Checkpoint-LAB-07)
 - [Checkpoint AI-02](Checkpoint-AI-02)
 - [Checkpoint LAB-06](Checkpoint-LAB-06)
