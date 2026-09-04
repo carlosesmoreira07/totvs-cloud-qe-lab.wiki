@@ -3,20 +3,20 @@
 ## Código publicado
 
 - Branch: [`master`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Commit: [`8b3a2f8`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/8b3a2f8da4d01538fd4011daa49c4a8ae92ae741)
-- SHA completo: `8b3a2f8da4d01538fd4011daa49c4a8ae92ae741`
-- Mensagem: `feat(ai-05): adiciona scorecard executivo de qualidade`
+- Commit: [`5455ac6`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/5455ac61269b0ae530e1624e7205955bda82acee)
+- SHA completo: `5455ac61269b0ae530e1624e7205955bda82acee`
+- Mensagem: `feat(ai-05): refina apresentação executiva do scorecard`
+- Implementação funcional original: [`8b3a2f8`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/8b3a2f8da4d01538fd4011daa49c4a8ae92ae741)
 - Execução remota: [Quality Gate CI](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions)
 
 ## Conteúdo do commit
 
-- `tools/scorecard/`: schema, regras determinísticas, tema [LAB], renderização HTML/Markdown e geração PDF local;
-- `tools/ai/executive-scorecard-schema.ts`: Structured Output estrito e classificação `OBSERVED`/`INFERRED`/`GAP`;
-- `tools/ai/executive-scorecard-intelligence.ts`: advisory OpenAI opcional com guardrails e fallback não bloqueante;
-- `tests/unit/executive-scorecard.test.ts`: 20 controles unitários para status, tendências, gaps, schemas, provider e artefatos;
-- `evidence/scorecard/`: JSON, Markdown, HTML e PDF versionados;
-- `.github/workflows/quality-gate.yml`: geração/upload determinístico e job consultivo separado;
-- `docs/10-executive-quality-scorecard.md`, `README.md`, `AGENTS.md` e `tools/impact-context.ts`: documentação, comandos e governança.
+- leitura executiva em PT-BR sem alteração das regras, cálculos ou status determinísticos;
+- faixa superior com status, tendência, data/hora, commit e contexto não oficial [LAB];
+- resumo executivo, oito cartões de dimensão, pontos de atenção, controles, lacunas e ações priorizadas;
+- paleta [LAB] cloud-tech com azul escuro, azul, ciano, neutros e cores semânticas;
+- PDF e HTML de três páginas com maior legibilidade, contraste e espaçamento;
+- advisory AI-05 com apresentação mais executiva, mantendo `OBSERVED`/`INFERRED`/`GAP` e decisão humana.
 
 ## Evidências executadas
 
@@ -35,10 +35,10 @@
 | `npm run test:observability` | 7 de 7 aprovados |
 | `npm run test:journeys` | 4 de 4 aprovados |
 | `npm run test:performance:smoke` | aprovado, thresholds [LAB] atendidos e comparação `IMPROVED` |
-| `npm run scorecard` | JSON/Markdown/HTML/PDF gerados; Overall `YELLOW` |
-| `npm run ai:scorecard` sem chave | fallback `AI_EXECUTIVE_SCORECARD_UNAVAILABLE` confirmado |
+| `npm run scorecard` | JSON/Markdown/HTML/PDF gerados; status geral `YELLOW` preservado |
+| `npm run ai:scorecard` sem chave | fallback `AI_EXECUTIVE_SCORECARD_UNAVAILABLE` confirmado; gate não afetado |
 | `npm run verify` | 117 de 117 testes aprovados |
-| inspeção visual HTML/PDF | contraste, cartões, páginas, rodapés, status e legibilidade aprovados; sem cortes ou overflow |
+| inspeção visual HTML/PDF | três páginas, contraste, tipografia, cartões, rodapés e legibilidade aprovados; sem cortes ou overflow |
 | `git diff --check` | 0 erros de formatação |
 
 ## Total atualizado de testes
@@ -55,6 +55,7 @@
 - baseline + current é comparação pontual, não série histórica;
 - o modelo padrão continua `gpt-5.4-mini`, configurável por `QE_AI_MODEL`;
 - IA não aprova, reprova, altera código, muda scorecard ou bloqueia o gate.
+- o JSON permanece fonte da verdade; a tradução e a leitura executiva são derivadas nos renderizadores.
 
 ## Fora deste checkpoint
 

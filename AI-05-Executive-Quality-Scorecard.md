@@ -21,7 +21,7 @@ O AI-05 responde, em poucas palavras:
 | Normalização | leitura do mapa de riscos e das evidências de resiliência, observabilidade, jornadas e performance |
 | Regras | status `GREEN`, `YELLOW`, `RED` e `UNKNOWN`; tendências `IMPROVING`, `STABLE`, `DEGRADING` e `UNKNOWN` |
 | Schema | validação Zod das nove dimensões, indicadores, evidências, riscos e limites |
-| Renderização | JSON, resumo Markdown, painel HTML e PDF local de três páginas |
+| Renderização | JSON como fonte da verdade, resumo Markdown e scorecard HTML/PDF de três páginas em PT-BR executivo |
 | IA consultiva | OpenAI via `AiProvider`, Structured Outputs, classificação `OBSERVED`/`INFERRED`/`GAP` e fallback seguro |
 | CI | scorecard determinístico no gate e job LLM separado, opcional e `continue-on-error` |
 
@@ -52,7 +52,13 @@ Cada dimensão contém status, tendência, evidências, indicadores, explicaçã
 | Resiliência | 6 de 6 cenários aprovados |
 | Performance | thresholds [LAB] atendidos e comparação `IMPROVED` |
 
-O `YELLOW` é intencional: mantém visíveis 12 riscos sem evidência serializada, uma cadeia parcial de spans em cenário de falha e a ausência de série histórica. Não é uma decisão de release.
+O `YELLOW` é intencional: mantém visíveis 12 riscos sem evidência serializada, uma cadeia parcial de rastreamento em cenário de falha e a ausência de série histórica. Não é uma decisão de release.
+
+## Leitura executiva
+
+O material apresenta no topo a situação geral, a direção observada, a principal atenção, o que está sob controle, as lacunas e a prioridade recomendada. As oito dimensões operacionais usam cartões com um status, uma métrica central e uma interpretação curta; detalhes de diagnóstico ficam em áreas secundárias.
+
+[LAB] A linguagem visual combina azul cloud, azul escuro, ciano, neutros claros e cores semânticas. É uma aproximação própria inspirada em referências públicas de tecnologia/cloud, sem logotipo ou identidade oficial TOTVS/T-Cloud.
 
 ## Regras resumidas
 

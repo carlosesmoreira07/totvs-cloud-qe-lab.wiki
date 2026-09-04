@@ -25,7 +25,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [AI-02](AI-02-Failure-Intelligence) | Como avaliar a degradação e recuperação distribuída com IA sem dar a ela poder de gate? | Ingestão de evidências JSON do LAB-06, métricas determinísticas, análise de consistência e guardrails |
 | [AI-03](AI-03-Telemetry-and-Trace-Intelligence) | Como correlacionar traces distribuídos e métricas sem alucinar causa raiz? | Ingestão de traces/métricas do LAB-07, correlação determinística, classificação rígida OBSERVED/INFERRED/GAP e guardrails |
 | [AI-04](AI-04-Journey-Intelligence) | Como avaliar a conformidade de jornadas sintéticas e SLAs com IA sem autoridade de release? | Ingestão de jornadas do LAB-08, correlação com telemetria/resiliência, classificação rígida e identificação de gargalos |
-| [AI-05](AI-05-Executive-Quality-Scorecard) | Como converter evidências heterogêneas em uma leitura executiva sem entregar a decisão à IA? | Scorecard determinístico em JSON/Markdown/HTML/PDF, comparação pontual de regressão e advisory estruturado opcional |
+| [AI-05](AI-05-Executive-Quality-Scorecard) | Como converter evidências heterogêneas em uma leitura executiva sem entregar a decisão à IA? | JSON determinístico e scorecard executivo em PT-BR no Markdown, HTML e PDF, com comparação pontual e advisory opcional |
 
 ## Limites
 

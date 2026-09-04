@@ -22,7 +22,7 @@
 - [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence)
 - [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence)
 - [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence)
-- [AI-05 — Executive Quality Scorecard](AI-05-Executive-Quality-Scorecard)
+- [AI-05 — Scorecard Executivo de Qualidade](AI-05-Executive-Quality-Scorecard)
 
 ### Governança
 
