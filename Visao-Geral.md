@@ -19,6 +19,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-05](LAB-05-Outbox-e-NATS) | Como garantir consistência transacional e entrega desacoplada em mensageria? | PostgreSQL, Transactional Outbox, NATS JetStream e consumer idempotente |
 | [LAB-06](LAB-06-Resiliencia-e-Recuperacao-Distribuida) | Como provar resiliência sob falhas distribuídas reais sem frameworks pesados? | Toxiproxy, falhas controladas no pipeline Outbox/NATS, invariantes e evidências JSON |
 | [LAB-07](LAB-07-Observability-and-Telemetry) | Como diagnosticar falhas assíncronas e quebras de contexto com traces e métricas? | OpenTelemetry, 6 spans correlacionados, propagação W3C, métricas QE, OTel Collector e Jaeger |
+| [LAB-08](LAB-08-Synthetic-and-End-to-End-Journeys) | Como validar o ciclo de vida assíncrono completo e SLAs sintéticos com jornadas sintéticas? | 4 jornadas automatizadas E2E, SLAs sintéticos, rastreabilidade ponta a ponta e evidências JSON |
 | [AI-01](AI-01-QE-Intelligence-Layer) | Como usar LLM para ampliar a revisão sem entregar a ela a decisão de qualidade? | Provider substituível, JSON validado, contexto mínimo e fallback não bloqueante |
 | [AI-02](AI-02-Failure-Intelligence) | Como avaliar a degradação e recuperação distribuída com IA sem dar a ela poder de gate? | Ingestão de evidências JSON do LAB-06, métricas determinísticas, análise de consistência e guardrails |
 | [AI-03](AI-03-Telemetry-and-Trace-Intelligence) | Como correlacionar traces distribuídos e métricas sem alucinar causa raiz? | Ingestão de traces/métricas do LAB-07, correlação determinística, classificação rígida OBSERVED/INFERRED/GAP e guardrails |
@@ -30,4 +31,4 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
 - [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de carga e segurança avançada permanecem fora deste checkpoint.
 
-Checkpoint atual: [AI-03 — Telemetry & Trace Intelligence](Checkpoint-AI-03).
+Checkpoint atual: [LAB-08 — Jornadas Sintéticas E2E](Checkpoint-LAB-08).

@@ -13,6 +13,7 @@
 - [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS)
 - [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida)
 - [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry)
+- [LAB-08 — Jornadas Sintéticas E2E](LAB-08-Synthetic-and-End-to-End-Journeys)
 
 ### Inteligência consultiva
 
@@ -23,6 +24,7 @@
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint LAB-08](Checkpoint-LAB-08)
 - [Checkpoint AI-03](Checkpoint-AI-03)
 - [Checkpoint LAB-07](Checkpoint-LAB-07)
 - [Checkpoint AI-02](Checkpoint-AI-02)

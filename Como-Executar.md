@@ -19,7 +19,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, 38 testes unitários, testes de API, contrato, integração, resiliência distribuída e observabilidade (Total: 68 testes).
+O comando executa typecheck, build, validação OpenAPI, 38 testes unitários, testes de API, contrato, integração, resiliência distribuída, observabilidade e jornadas sintéticas ponta a ponta (Total: 72 testes).
 
 ## Mock manual
 
@@ -31,6 +31,9 @@ curl http://127.0.0.1:4010/health
 ## Suítes isoladas
 
 ```bash
+# Jornadas sintéticas ponta a ponta e SLAs (LAB-08)
+npm run test:journeys
+
 # Controles de observabilidade e telemetria (LAB-07)
 npm run test:observability
 
