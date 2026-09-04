@@ -16,10 +16,12 @@
 ### Inteligência consultiva
 
 - [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer)
+- [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence)
 
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint AI-02](Checkpoint-AI-02)
 - [Checkpoint LAB-06](Checkpoint-LAB-06)
 - [Checkpoint LAB-05](Checkpoint-LAB-05)
 - [Checkpoint AI-01](Checkpoint-AI-01)

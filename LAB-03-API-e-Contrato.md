@@ -1,4 +1,4 @@
-# LAB-03 — API e Contrato
+> [LAB] Controles Playwright de API e conformidade com o contrato OpenAPI.
 
 ## Objetivo
 

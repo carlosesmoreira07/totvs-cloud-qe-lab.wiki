@@ -1,4 +1,4 @@
-# Checkpoint LAB-04
+> [LAB] Registro oficial do checkpoint LAB-04 no master branch.
 
 ## Código publicado
 

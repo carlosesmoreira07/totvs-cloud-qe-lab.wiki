@@ -1,4 +1,4 @@
-# LAB-05 — PostgreSQL, Transactional Outbox e NATS JetStream
+> [LAB] Arquitetura transacional distribuída com persistência PostgreSQL, Transactional Outbox e NATS JetStream.
 
 ## Objetivo
 

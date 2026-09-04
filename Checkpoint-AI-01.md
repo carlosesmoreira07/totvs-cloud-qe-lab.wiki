@@ -1,4 +1,4 @@
-# Checkpoint AI-01
+> [LAB] Registro oficial do checkpoint AI-01 no master branch.
 
 ## Código publicado
 

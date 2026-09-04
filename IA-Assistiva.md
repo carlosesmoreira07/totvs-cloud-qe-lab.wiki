@@ -1,4 +1,4 @@
-# IA Assistiva
+> [LAB] Princípios, limites e governança para uso de modelos de linguagem em Quality Engineering.
 
 ## Papel
 

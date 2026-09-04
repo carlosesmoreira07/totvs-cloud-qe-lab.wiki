@@ -16,16 +16,17 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 6. [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS): consistência transacional, Transactional Outbox e NATS JetStream.
 7. [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida): Distributed Failure & Recovery Pack com Toxiproxy, consistência sob partição e evidências diagnósticas em JSON.
 8. [AI-01 — QE Intelligence Layer](AI-01-QE-Intelligence-Layer): análise consultiva de mudanças, sem poder de gate.
-9. [Como Executar](Como-Executar): instalação e validação local.
+9. [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence): Failure Intelligence consultivo correlacionando métricas determinísticas e evidências de resiliência distribuída do LAB-06.
+10. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit d57d2c1](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d57d2c1)
+- Entrega atual: [commit 554d083](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/554d083)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 8 testes unitários e 23 controles Playwright aprovados (Total: 31 testes).
-- Escopo: LAB-01 a LAB-06 e AI-01.
-- Registro atual: [Checkpoint LAB-06](Checkpoint-LAB-06).
-- Histórico: [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate aprovado, com OpenAPI válida, build, typecheck, 22 testes unitários e 23 controles Playwright aprovados (Total: 45 testes).
+- Escopo: LAB-01 a LAB-06 e AI-01 a AI-02.
+- Registro atual: [Checkpoint AI-02](Checkpoint-AI-02).
+- Histórico: [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

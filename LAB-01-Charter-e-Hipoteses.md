@@ -1,4 +1,4 @@
-# LAB-01 — Charter e Hipóteses
+> [LAB] Base documental e controle de hipóteses para o estudo de Quality Engineering em Cloud.
 
 ## Objetivo
 

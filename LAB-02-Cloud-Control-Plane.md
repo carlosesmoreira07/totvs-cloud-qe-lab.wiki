@@ -1,4 +1,4 @@
-# LAB-02 — Cloud Control Plane
+> [LAB] Contrato OpenAPI 3.1 e mock local executável de um Cloud Control Plane fictício.
 
 ## Objetivo
 

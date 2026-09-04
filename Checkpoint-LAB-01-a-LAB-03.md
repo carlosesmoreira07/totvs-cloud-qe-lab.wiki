@@ -1,4 +1,4 @@
-# Checkpoint LAB-01 a LAB-03
+> [LAB] Registro oficial do checkpoint inicial (LAB-01 a LAB-03) no master branch.
 
 ## Código publicado
 

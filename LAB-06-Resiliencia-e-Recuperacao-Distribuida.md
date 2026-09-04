@@ -1,4 +1,4 @@
-# LAB-06 — Distributed Failure & Recovery Pack
+> [LAB] Validação determinística de resiliência sob falhas distribuídas reais e controladas (Toxiproxy, retenção, rollback e redelivery).
 
 ## Objetivo
 

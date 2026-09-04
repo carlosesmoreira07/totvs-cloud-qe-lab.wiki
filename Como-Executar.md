@@ -1,4 +1,4 @@
-# Como Executar
+> [LAB] Guia de execução rápida e reproduzível para o ambiente local de testes e infraestrutura.
 
 ## Pré-requisitos
 
@@ -19,7 +19,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, testes unitários, testes de API, contrato, integração e resiliência distribuída.
+O comando executa typecheck, build, validação OpenAPI, 22 testes unitários, testes de API, contrato, integração e resiliência distribuída (Total: 45 testes).
 
 ## Mock manual
 
@@ -45,12 +45,22 @@ npm run test:contract
 
 # Validação do contrato OpenAPI
 npm run validate:openapi
+
+# Testes unitários (AI-01 e AI-02)
+npm run test:unit
 ```
 
-Para repetir somente a suíte de resiliência distribuída:
+## QE Intelligence Layer (IA assistiva)
 
 ```bash
-npx playwright test tests/resiliency/failure-recovery.spec.ts
+# Executar AI advisory consultivo de PR
+npm run ai:advisory
+
+# Executar AI Failure Intelligence consultivo sobre evidências do LAB-06
+npm run ai:failure-advisory
+
+# Gerar contexto determinístico de impacto
+npm run impact:context
 ```
 
 ## Infraestrutura local
@@ -66,11 +76,3 @@ curl http://127.0.0.1:8474/proxies
 # Derrubar infraestrutura
 docker compose -f infra/docker-compose.yml down -v
 ```
-
-## Contexto consultivo de impacto
-
-```bash
-npm run impact:context
-```
-
-[LAB] Esse comando não decide qualidade: apenas identifica superfícies alteradas, controles candidatos e perguntas para revisão humana.

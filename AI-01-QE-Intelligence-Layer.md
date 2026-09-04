@@ -1,4 +1,4 @@
-# AI-01 — QE Intelligence Layer
+> [LAB] Camada consultiva de inteligência para análise de impacto de PR, riscos e gaps sem autoridade de Quality Gate.
 
 ## Objetivo
 

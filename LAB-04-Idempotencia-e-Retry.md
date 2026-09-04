@@ -1,4 +1,4 @@
-# LAB-04 — Idempotência e Retry
+> [LAB] Semântica de concorrência, retries sequenciais e prevenção de duplicidade no provisionamento assíncrono.
 
 ## Objetivo
 
