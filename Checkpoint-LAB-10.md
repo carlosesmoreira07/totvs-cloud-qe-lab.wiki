@@ -3,8 +3,9 @@
 ## Código publicado
 
 - Branch: [`master`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Commit: [`2f95209`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/2f952096db4edc8c9af87da9c4d9c4ec9d72f076)
+- Commit principal: [`2f95209`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/2f952096db4edc8c9af87da9c4d9c4ec9d72f076)
 - Mensagem: `feat(lab-10): implementa pacote de qualidade de segurança`
+- Ajuste de portabilidade do ZAP no Linux CI: [`66bb050`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/66bb0508f8f33b61456546d45595e6301fcac095)
 - Execução remota: [Quality Gate CI](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions)
 
 ## Conteúdo do commit
@@ -33,4 +34,4 @@
 
 ## Decisão e limites
 
-[LAB] Não há finding aberto `HIGH`/`CRITICAL`; os quatro findings médios do ZAP foram aceitos no contexto do laboratório. O gap IAM mantém revisão humana obrigatória e status amarelo. Pentest, DAST ativo, IAM, fuzzing, SBOM, assinatura e ambientes reais permanecem fora deste checkpoint.
+[LAB] Não há finding aberto `HIGH`/`CRITICAL`; um finding médio do ZAP, normalizado por regra/origem, foi aceito no contexto do laboratório. O gap IAM mantém revisão humana obrigatória e status amarelo. Pentest, DAST ativo, IAM, fuzzing, SBOM, assinatura e ambientes reais permanecem fora deste checkpoint.

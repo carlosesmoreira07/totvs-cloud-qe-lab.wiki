@@ -26,7 +26,7 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 
 ## Checkpoint atual
 
-- Entrega atual: [commit 2f95209](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/2f952096db4edc8c9af87da9c4d9c4ec9d72f076)
+- Entrega atual: [commit 66bb050](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/66bb0508f8f33b61456546d45595e6301fcac095)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
 - Resultado: Quality Gate local aprovado, com OpenAPI 3.1 válida, build, typecheck, 90 testes unitários e 46 controles Playwright aprovados (Total: 136 testes). O Security Status determinístico é `YELLOW`: quatro scanners executados, zero findings abertos `HIGH`/`CRITICAL` e gap IAM explicitamente conhecido.
 - Escopo: LAB-01 a LAB-10 e AI-01 a AI-05.

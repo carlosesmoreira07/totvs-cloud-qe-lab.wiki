@@ -23,7 +23,7 @@ Os formatos dos scanners são normalizados em `findings.json`. `summary.json` ap
 - Security Status: `YELLOW`.
 - Quatro scanners executados e quatro controles críticos aprovados.
 - Zero findings abertos `HIGH` ou `CRITICAL`.
-- Quatro ocorrências `MEDIUM` do ZAP estão `ACCEPTED_LAB`: `Cache-Control: no-store` é deliberado nas respostas operacionais.
+- Um finding `MEDIUM` do ZAP está `ACCEPTED_LAB`: o alerta é normalizado por regra/origem, e `Cache-Control: no-store` é deliberado nas respostas operacionais.
 - `SECURITY_GAP_IAM_NOT_IMPLEMENTED` permanece explícito e impede status verde.
 
 ## Executar
