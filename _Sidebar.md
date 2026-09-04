@@ -12,6 +12,7 @@
 - [LAB-04 — Idempotência e Retry](LAB-04-Idempotencia-e-Retry)
 - [LAB-05 — Outbox e NATS](LAB-05-Outbox-e-NATS)
 - [LAB-06 — Resiliência e Recuperação](LAB-06-Resiliencia-e-Recuperacao-Distribuida)
+- [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry)
 
 ### Inteligência consultiva
 
@@ -21,6 +22,7 @@
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint LAB-07](Checkpoint-LAB-07)
 - [Checkpoint AI-02](Checkpoint-AI-02)
 - [Checkpoint LAB-06](Checkpoint-LAB-06)
 - [Checkpoint LAB-05](Checkpoint-LAB-05)

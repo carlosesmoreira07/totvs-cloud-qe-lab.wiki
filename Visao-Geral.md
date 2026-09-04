@@ -18,6 +18,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [LAB-04](LAB-04-Idempotencia-e-Retry) | Como impedir que retries legítimos dupliquem provisionamentos assíncronos? | Semântica idempotente, mapa de riscos e controles de integração |
 | [LAB-05](LAB-05-Outbox-e-NATS) | Como garantir consistência transacional e entrega desacoplada em mensageria? | PostgreSQL, Transactional Outbox, NATS JetStream e consumer idempotente |
 | [LAB-06](LAB-06-Resiliencia-e-Recuperacao-Distribuida) | Como provar resiliência sob falhas distribuídas reais sem frameworks pesados? | Toxiproxy, falhas controladas no pipeline Outbox/NATS, invariantes e evidências JSON |
+| [LAB-07](LAB-07-Observability-and-Telemetry) | Como diagnosticar falhas assíncronas e quebras de contexto com traces e métricas? | OpenTelemetry, 6 spans correlacionados, propagação W3C, métricas QE, OTel Collector e Jaeger |
 | [AI-01](AI-01-QE-Intelligence-Layer) | Como usar LLM para ampliar a revisão sem entregar a ela a decisão de qualidade? | Provider substituível, JSON validado, contexto mínimo e fallback não bloqueante |
 | [AI-02](AI-02-Failure-Intelligence) | Como avaliar a degradação e recuperação distribuída com IA sem dar a ela poder de gate? | Ingestão de evidências JSON do LAB-06, métricas determinísticas, análise de consistência e guardrails |
 
@@ -26,6 +27,6 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [LAB] O projeto é pessoal, público e não oficial.
 - [LAB] O mock não reproduz produto interno da TOTVS.
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
-- [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, performance e observabilidade distribuída permanecem fora deste checkpoint.
+- [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de carga e segurança avançada permanecem fora deste checkpoint.
 
-Checkpoint atual: [AI-02 — Failure Intelligence](AI-02-Failure-Intelligence).
+Checkpoint atual: [LAB-07 — Observability & Telemetry](LAB-07-Observability-and-Telemetry).
