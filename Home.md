@@ -16,9 +16,9 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 
 ## Checkpoint atual
 
-- Código: [commit d69c0be](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
+- Laboratórios: [commit d69c0be](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: OpenAPI válida, build e typecheck aprovados, 7 testes aprovados.
+- Resultado: [Quality Gate aprovado](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions/runs/33829648653), com OpenAPI válida, build, typecheck e 7 testes aprovados.
 - Escopo: somente LAB-01, LAB-02 e LAB-03.
 - Registro completo: [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 

@@ -3,8 +3,10 @@
 ## Código publicado
 
 - Branch: [`master`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Commit: [`d69c0be`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
+- Commit dos laboratórios: [`d69c0be`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
 - Mensagem: `feat: estrutura os três primeiros laboratórios de QE em Cloud`
+- Ajustes do gate: [`24451fb`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/24451fb) e [`be967d2`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/be967d2)
+- Execução remota: [Quality Gate aprovado](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/actions/runs/33829648653)
 
 ## Conteúdo do commit
 
@@ -26,4 +28,3 @@
 ## Fora deste checkpoint
 
 [LAB] Performance, segurança, NATS, Outbox, persistência, dashboard, Jira, ambientes reais e CI ampliado ficam para laboratórios futuros.
-
