@@ -1,0 +1,35 @@
+# TOTVS Cloud QE Lab
+
+> [LAB] Laboratório pessoal, público e não oficial de Quality Engineering aplicado a Cloud. Não representa arquitetura, processos, dados ou decisões da TOTVS.
+
+O projeto transforma riscos em controles executáveis, evidências observáveis e decisões objetivas:
+
+**Risco → Controle → Evidência → Decisão**
+
+## Entenda em poucos minutos
+
+1. [Visão Geral](Visao-Geral): propósito, limites e mapa da entrega.
+2. [LAB-01 — Charter e Hipóteses](LAB-01-Charter-e-Hipoteses): base documental e proteção contra suposições.
+3. [LAB-02 — Cloud Control Plane](LAB-02-Cloud-Control-Plane): contrato OpenAPI e mock fictício.
+4. [LAB-03 — API e Contrato](LAB-03-API-e-Contrato): riscos protegidos pela suíte Playwright.
+5. [Como Executar](Como-Executar): instalação e validação local.
+
+## Checkpoint atual
+
+- Código: [commit d69c0be](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/d69c0be46f767749ff7cef33596e1ffca46e33aa)
+- Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
+- Resultado: OpenAPI válida, build e typecheck aprovados, 7 testes aprovados.
+- Escopo: somente LAB-01, LAB-02 e LAB-03.
+
+## Classificação das informações
+
+- [PUB]: informação pública confirmada e citada;
+- [VAGA]: informação explicitamente publicada na vaga;
+- [LAB]: decisão exclusiva deste laboratório;
+- [VALIDAR]: hipótese para validação após onboarding.
+
+## Limites conscientes
+
+[LAB] Não há integração com ambientes reais, Jira, dashboards, performance, segurança, NATS ou Outbox. IA é apenas assistiva e nunca funciona como Quality Gate.
+
+Consulte o [repositório principal](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab) para código e documentação versionada.
