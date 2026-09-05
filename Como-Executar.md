@@ -20,7 +20,7 @@ docker compose -f infra/docker-compose.yml up -d --wait
 npm run verify
 ```
 
-O comando executa typecheck, build, validação OpenAPI, 90 testes unitários e 46 controles Playwright de API, contrato, integração, resiliência, observabilidade, jornadas, performance e segurança (Total: 136 testes).
+O comando executa typecheck, build, validação OpenAPI, 103 testes unitários e 46 controles Playwright de API, contrato, integração, resiliência, observabilidade, jornadas, performance e segurança (Total: 149 testes).
 
 ## Mock manual
 
@@ -101,6 +101,9 @@ npm run scorecard
 
 # Interpretar o scorecard com IA consultiva; sem chave usa fallback seguro
 npm run ai:scorecard
+
+# Interpretar findings determinísticos do LAB-10; sem chave usa fallback seguro
+npm run ai:security-advisory
 ```
 
 Artefatos: [`current.json`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/current.json), [`executive-summary.md`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-summary.md), [`executive-scorecard.html`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-scorecard.html) e [`executive-scorecard.pdf`](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/blob/master/evidence/scorecard/executive-scorecard.pdf). O JSON preserva os códigos determinísticos; os outros três formatos apresentam a leitura executiva em PT-BR.

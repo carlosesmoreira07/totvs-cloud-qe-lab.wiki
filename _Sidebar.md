@@ -24,10 +24,12 @@
 - [AI-03 — Telemetry & Trace Intelligence](AI-03-Telemetry-and-Trace-Intelligence)
 - [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence)
 - [AI-05 — Scorecard Executivo de Qualidade](AI-05-Executive-Quality-Scorecard)
+- [AI-06 — Security Intelligence](AI-06-Security-Intelligence)
 
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint AI-06](Checkpoint-AI-06)
 - [Checkpoint LAB-10](Checkpoint-LAB-10)
 - [Checkpoint AI-05](Checkpoint-AI-05)
 - [Checkpoint LAB-09](Checkpoint-LAB-09)
