@@ -16,6 +16,7 @@
 - [LAB-08 — Jornadas Sintéticas E2E](LAB-08-Synthetic-and-End-to-End-Journeys)
 - [LAB-09 — Performance & Baseline](LAB-09-Performance-and-Baseline)
 - [LAB-10 — Security Quality Pack](LAB-10-Security-Quality-Pack)
+- [LAB-11 — Historical Quality Trends](LAB-11-Historical-Quality-Trends)
 
 ### Inteligência consultiva
 
