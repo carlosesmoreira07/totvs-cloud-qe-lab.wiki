@@ -17,6 +17,7 @@
 - [LAB-09 — Performance & Baseline](LAB-09-Performance-and-Baseline)
 - [LAB-10 — Security Quality Pack](LAB-10-Security-Quality-Pack)
 - [LAB-11 — Historical Quality Trends](LAB-11-Historical-Quality-Trends)
+- [LAB-12 — Final Executive & Portfolio Pack](LAB-12-Final-Executive-and-Portfolio-Pack)
 
 ### Inteligência consultiva
 

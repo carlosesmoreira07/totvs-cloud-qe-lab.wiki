@@ -37,4 +37,4 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
 - [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de estresse volumétrico extremo, IAM, pentest e DAST ativo permanecem fora deste checkpoint.
 
-Checkpoint atual: [AI-07 — Trend & Regression Intelligence](Checkpoint-AI-07).
+Checkpoint atual: [LAB-12 — Final Executive & Portfolio Pack](Checkpoint-LAB-12).
