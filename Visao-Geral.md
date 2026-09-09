@@ -28,6 +28,7 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 | [AI-04](AI-04-Journey-Intelligence) | Como avaliar a conformidade de jornadas sintéticas e SLAs com IA sem autoridade de release? | Ingestão de jornadas do LAB-08, correlação com telemetria/resiliência, classificação rígida e identificação de gargalos |
 | [AI-05](AI-05-Executive-Quality-Scorecard) | Como converter evidências heterogêneas em uma leitura executiva sem entregar a decisão à IA? | JSON determinístico e scorecard executivo em PT-BR no Markdown, HTML e PDF, com comparação pontual e advisory opcional |
 | [AI-06](AI-06-Security-Intelligence) | Como transformar findings determinísticos em prioridades úteis sem usar IA como scanner ou gate? | Métricas TypeScript, correlação rastreável, Structured Outputs, guardrails e fallback não bloqueante |
+| [AI-07](AI-07-Trend-and-Regression-Intelligence) | Como contextualizar e explicar a evolução temporal da qualidade sem permitir que a IA invente ou recalcule tendências? | Ingestão de history.json e trends.json do LAB-11, correlação pré-LLM, Structured Outputs Zod e fallback seguro |
 
 ## Limites
 
@@ -36,4 +37,4 @@ Um laboratório de testes pode acumular ferramentas sem esclarecer qual risco es
 - [VALIDAR] Arquitetura, contratos, processos e Quality Gates reais somente podem ser conhecidos em contexto autorizado após onboarding.
 - [LAB] Kubernetes, cluster NATS, Dead Letter Queue avançada, testes de estresse volumétrico extremo, IAM, pentest e DAST ativo permanecem fora deste checkpoint.
 
-Checkpoint atual: [LAB-11 — Historical Quality Trends](Checkpoint-LAB-11).
+Checkpoint atual: [AI-07 — Trend & Regression Intelligence](Checkpoint-AI-07).

@@ -24,16 +24,17 @@ O projeto transforma riscos em controles executáveis, evidências observáveis 
 16. [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence): análise consultiva de jornadas sintéticas completas, conformidade de SLA sintético, correlação com telemetria/resiliência e detecção de gargalos.
 17. [AI-05 — Executive Quality Scorecard](AI-05-Executive-Quality-Scorecard): síntese determinística em JSON e leitura executiva em PT-BR no Markdown, HTML e PDF, com advisory opcional.
 18. [AI-06 — Security Intelligence](AI-06-Security-Intelligence): priorização consultiva de findings determinísticos de segurança, com contexto mínimo, saída estruturada e decisão humana.
-19. [Como Executar](Como-Executar): instalação e validação local.
+19. [AI-07 — Trend & Regression Intelligence](AI-07-Trend-and-Regression-Intelligence): análise consultiva de tendências históricas determinísticas, detecção de regressão e perguntas estruturadas sem recálculo pela LLM.
+20. [Como Executar](Como-Executar): instalação e validação local.
 
 ## Checkpoint atual
 
-- Entrega atual: [commit a67fa8a](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/a67fa8ac7fec3c93da4cba1b93fefb09f471f30e)
+- Entrega atual: [commit 886a2cc](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/commit/886a2ccbae7c4f4be2a7a40b8a1c97a8286a1df7)
 - Branch: [master](https://github.com/carlosesmoreira07/totvs-cloud-qe-lab/tree/master)
-- Resultado: Quality Gate local aprovado com OpenAPI 3.1 válida, build, typecheck, 116 testes unitários e 46 controles Playwright aprovados (Total: 162 testes). LAB-11 implementa série histórica determinística com consolidação de snapshots, detecção de evolução em 9 dimensões de qualidade, suporte a sparklines e separação estrita entre comparação pontual e tendência histórica (>= 3 checkpoints).
-- Escopo: LAB-01 a LAB-11 e AI-01 a AI-06.
-- Registro atual: [Checkpoint LAB-11](Checkpoint-LAB-11).
-- Histórico: [Checkpoint AI-06](Checkpoint-AI-06), [Checkpoint LAB-10](Checkpoint-LAB-10), [Checkpoint AI-05](Checkpoint-AI-05), [Checkpoint LAB-09](Checkpoint-LAB-09), [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
+- Resultado: Quality Gate local aprovado com OpenAPI 3.1 válida, build, typecheck, 129 testes unitários e 46 controles Playwright aprovados (Total: 175 testes). O AI-07 interpreta a série histórica do LAB-11 e scorecard determinístico gerando Structured Outputs consultivos, correlação pré-LLM, guardrails estritos e fallback seguro.
+- Escopo: LAB-01 a LAB-11 e AI-01 a AI-07.
+- Registro atual: [Checkpoint AI-07](Checkpoint-AI-07).
+- Histórico: [Checkpoint LAB-11](Checkpoint-LAB-11), [Checkpoint AI-06](Checkpoint-AI-06), [Checkpoint LAB-10](Checkpoint-LAB-10), [Checkpoint AI-05](Checkpoint-AI-05), [Checkpoint LAB-09](Checkpoint-LAB-09), [Checkpoint AI-04](Checkpoint-AI-04), [Checkpoint LAB-08](Checkpoint-LAB-08), [Checkpoint AI-03](Checkpoint-AI-03), [Checkpoint LAB-07](Checkpoint-LAB-07), [Checkpoint AI-02](Checkpoint-AI-02), [Checkpoint LAB-06](Checkpoint-LAB-06), [Checkpoint LAB-05](Checkpoint-LAB-05), [Checkpoint AI-01](Checkpoint-AI-01), [Checkpoint LAB-04](Checkpoint-LAB-04) e [Checkpoint LAB-01 a LAB-03](Checkpoint-LAB-01-a-LAB-03).
 
 ## Classificação das informações
 

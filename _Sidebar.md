@@ -26,10 +26,13 @@
 - [AI-04 — Journey Intelligence](AI-04-Journey-Intelligence)
 - [AI-05 — Scorecard Executivo de Qualidade](AI-05-Executive-Quality-Scorecard)
 - [AI-06 — Security Intelligence](AI-06-Security-Intelligence)
+- [AI-07 — Trend & Regression Intelligence](AI-07-Trend-and-Regression-Intelligence)
 
 ### Governança
 
 - [IA Assistiva](IA-Assistiva)
+- [Checkpoint AI-07](Checkpoint-AI-07)
+- [Checkpoint LAB-11](Checkpoint-LAB-11)
 - [Checkpoint AI-06](Checkpoint-AI-06)
 - [Checkpoint LAB-10](Checkpoint-LAB-10)
 - [Checkpoint AI-05](Checkpoint-AI-05)
