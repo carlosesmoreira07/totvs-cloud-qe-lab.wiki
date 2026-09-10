@@ -21,7 +21,7 @@ O AI-05 responde, em poucas palavras:
 | Normalização | leitura do mapa de riscos e das evidências de resiliência, observabilidade, jornadas e performance |
 | Regras | status `GREEN`, `YELLOW`, `RED` e `UNKNOWN`; tendências `IMPROVING`, `STABLE`, `DEGRADING` e `UNKNOWN` |
 | Schema | validação Zod das nove dimensões, indicadores, evidências, riscos e limites |
-| Renderização | JSON como fonte da verdade, resumo Markdown e scorecard HTML/PDF de três páginas em PT-BR executivo |
+| Renderização | JSON como fonte da verdade, resumo Markdown e scorecard HTML/PDF de duas páginas em PT-BR executivo |
 | IA consultiva | OpenAI via `AiProvider`, Structured Outputs, classificação `OBSERVED`/`INFERRED`/`GAP` e fallback seguro |
 | CI | scorecard determinístico no gate e job LLM separado, opcional e `continue-on-error` |
 

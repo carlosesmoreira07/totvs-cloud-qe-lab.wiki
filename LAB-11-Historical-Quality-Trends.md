@@ -57,7 +57,7 @@ Para evitar falsas conclusões a partir de variações isoladas entre duas colet
 - **Checkpoints analisados**: 3 (`d1a197d` / LAB-09, `2f95209` / LAB-10, `a67fa8a` / LAB-11).
 - **Tendência geral**: `IMPROVING` (riscos aumentaram de 5 para 17 cobertos; controles aprovados de 5 para 20; scanners de segurança instrumentados; 0 falhas).
 - **Comparação pontual recente**: `STABLE` (entre LAB-10 e LAB-11, mantendo todos os controles operacionais íntegros).
-- **Scorecard executivo**: Atualizado com sparklines SVG integrados nos cards de dimensão, exibição de tendência determinística e preservação estrita do layout A4 landscape de 3 páginas.
+- **Scorecard executivo**: Atualizado com sparklines SVG integrados nos cards de dimensão, exibição de tendência determinística e preservação estrita do layout A4 landscape de 2 páginas.
 
 ## Executar
 

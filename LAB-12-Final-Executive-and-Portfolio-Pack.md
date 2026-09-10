@@ -24,11 +24,11 @@ Consolidar o laboratório como uma entrega completa e de alto nível de Quality 
 
 ## Métricas Finais Consolidadas
 
-- **Total de Testes Automatizados**: **175 testes** (129 unitários e baseados em propriedades, 17 de contrato/API/segurança Playwright, mais suítes de containers de resiliência, jornadas e integração).
+- **Total de Testes Automatizados**: **176 testes** (130 unitários e baseados em propriedades, 46 Playwright cobrindo contrato, API, segurança, integração, resiliência, observabilidade e jornadas).
 - **Flaky Tests**: **0 (Zero)** — suíte 100% determinística com isolamento de estado e mocks herméticos.
 - **Módulos de Laboratório Entregues**: **12 LABs** (LAB-01 a LAB-12).
 - **Módulos de IA Consultiva Entregues**: **7 Módulos** (AI-01 a AI-07).
-- **Quality Scorecard**: Relatório executivo diagramado em exatamente 3 páginas A4 landscape para diretoria e auditoria.
+- **Quality Scorecard**: Relatório executivo diagramado em exatamente 2 páginas A4 landscape para diretoria e auditoria.
 - **Governança de IA**: Advisory Only com validação estrita via Zod, fallbacks determinísticos e 0% de poder autônomo sobre Quality Gates.
 
 ## Fechamento de Escopo: LAB SCOPE COMPLETE

@@ -5,7 +5,7 @@
 [LAB] Estabelecer uma camada didática, determinística e reproduzível de **Performance Testing e Baseline Quality** aplicada ao fluxo assíncrono do laboratório:
 
 ```text
-Client / k6 -> API HTTP Fastify -> PostgreSQL (Outbox) -> NATS JetStream -> Async Consumer
+Client / k6 -> Control Plane API (node:http) -> PostgreSQL (Outbox) -> NATS JetStream -> Async Consumer
 ```
 
 O foco principal do LAB-09 é responder:
