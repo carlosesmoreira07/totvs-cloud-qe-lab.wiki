@@ -55,4 +55,4 @@ npm run ai:trend-advisory
 
 [LAB] O AI-07 não implementa RAG, embeddings, banco de dados vetorial, auto-remediação, modelos preditivos bayesianos ou séries temporais contínuas de alta frequência (TSDB/Prometheus). Toda análise reflete estritamente os snapshots versionados dos checkpoints do laboratório.
 
-Checkpoint: [AI-07](Checkpoint-AI-07).
+Checkpoint: [AI-07](Historico-de-Evolucao).

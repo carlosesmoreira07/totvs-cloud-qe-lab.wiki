@@ -54,4 +54,4 @@ diff + riscos/controles + resumo dos testes + OpenAPI
 
 [LAB] A camada não altera código, não cria testes, não altera riscos, não executa comandos e não decide release. Histórico de flakiness, embeddings, RAG, observabilidade e dashboards continuam fora do escopo.
 
-Veja o [checkpoint do AI-01](Checkpoint-AI-01).
+Veja o [checkpoint do AI-01](Historico-de-Evolucao).

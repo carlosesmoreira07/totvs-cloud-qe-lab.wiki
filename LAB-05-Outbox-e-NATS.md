@@ -62,4 +62,4 @@ PostgreSQL [Transação Idempotente]
 
 [LAB] Topologia em nó único, sem Dead Letter Queue (DLQ) avançada, sem Change Data Capture (CDC) e sem observabilidade OpenTelemetry completa.
 
-Veja o [checkpoint do LAB-05](Checkpoint-LAB-05).
+Veja o [checkpoint do LAB-05](Historico-de-Evolucao).

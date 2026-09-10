@@ -36,4 +36,4 @@ Cada tentativa ecoa seu `X-Correlation-Id` e recebe um `X-Request-Id` único. O 
 
 [LAB] O registro de idempotência vive em memória e é atômico apenas dentro de um único processo Node.js. Reinício, múltiplas réplicas, persistência distribuída, TTL, NATS e Outbox ficam para laboratórios futuros.
 
-Veja o [checkpoint do LAB-04](Checkpoint-LAB-04).
+Veja o [checkpoint do LAB-04](Historico-de-Evolucao).

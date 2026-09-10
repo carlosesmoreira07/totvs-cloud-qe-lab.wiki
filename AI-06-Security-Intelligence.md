@@ -43,4 +43,4 @@ npm run ai:security-advisory
 
 [LAB] O AI-06 não implementa histórico, RAG, embeddings, auto-remediação, IAM, Kubernetes security, pentest ofensivo ou DAST ativo. Ausência de findings nos controles executados não significa ausência de vulnerabilidades.
 
-Checkpoint: [AI-06](Checkpoint-AI-06).
+Checkpoint: [AI-06](Historico-de-Evolucao).

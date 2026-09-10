@@ -27,5 +27,5 @@
 
 Cada teste registra annotations `risk` e `control`, mantendo explícita a razão de existir do controle.
 
-Veja o [checkpoint completo](Checkpoint-LAB-01-a-LAB-03).
+Veja o [checkpoint completo](Historico-de-Evolucao).
 

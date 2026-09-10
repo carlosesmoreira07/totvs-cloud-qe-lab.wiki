@@ -99,4 +99,4 @@ Sem `OPENAI_API_KEY`, o segundo comando retorna `AI_EXECUTIVE_SCORECARD_UNAVAILA
 
 [LAB] Permanecem fora deste checkpoint: série histórica, segurança automatizada, SAST/DAST, Kubernetes, SLA real, Grafana corporativo, auto-remediação, RAG, embeddings e vector database.
 
-Checkpoint: [AI-05](Checkpoint-AI-05).
+Checkpoint: [AI-05](Historico-de-Evolucao).
